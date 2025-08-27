@@ -1,4 +1,4 @@
-import { faArrowRight, faHeart } from "@fortawesome/free-solid-svg-icons";
+import { faArrowRight, faHeart, faSearch } from "@fortawesome/free-solid-svg-icons";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { NavLink } from "react-router-dom";
 import axios from "axios";
@@ -42,11 +42,16 @@ export default function Cars() {
 
   return (
     <div className="bg-black p-3">
-      <div className="d-flex justify-content-between align-items-center p-5 d-flex flex-column">
+      <div className="d-flex p-5 d-flex flex-column">
         <h1 className="text-light col-12 text-center p-3">Catálogo</h1>
-        <input className="w-75 form-control border border-1 border-danger input-cars" value={busca} onChange={(e) => setBusca(e.target.value)} type="search" />
-        <div className="d-flex w-75 align-items-center p-4">
-          <NavLink to='/registerCars' className="btn btn-outline-danger w-100">Adicione seu carro</NavLink>
+        <div className="d-flex flex-column flex-sm-row justify-content-center align-items-center">
+          <div className="d-flex w-100 justify-content-center align-items-center">
+            <FontAwesomeIcon icon={faSearch} color="#ffffff" className="px-2" />
+            <input className="form-control border border-1 border-danger input-cars" value={busca} onChange={(e) => setBusca(e.target.value)} type="search" />
+          </div>
+          <div className="d-flex w-75 align-items-center p-4">
+            <NavLink to='/registerCars' className="btn btn-outline-danger w-100">Adicione seu carro</NavLink>
+          </div>
         </div>
       </div>
       <div className="d-flex justify-content-around p-2">

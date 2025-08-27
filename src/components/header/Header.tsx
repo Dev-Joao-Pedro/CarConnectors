@@ -31,34 +31,38 @@ const Header = () => {
         <div className="d-none d-lg-block">
           <Navbar />
         </div>
-        <div className={isButtonPressed ? 'modal d-flex p-2' : 'd-none'}>
-          <button className="btn" onClick={handleButtonClick}><FontAwesomeIcon className="text-light" icon={faX} /></button>
-          <div className="side p-2 w-100 rounded my-2">
-            <FontAwesomeIcon className="text-danger" icon={faHouse} />
-            <NavLink to='/' className='me-3 ms-1 text-decoration-none text-danger active'>Home</NavLink>
+        <div className={isButtonPressed ? 'modal d-flex justify-content-between p-2' : 'd-none'}>
+          <div> 
+            <button className="btn" onClick={handleButtonClick}><FontAwesomeIcon className="text-light" icon={faX} /></button>
+            <div className="side p-2 w-100 rounded my-2">
+              <FontAwesomeIcon className="text-danger" icon={faHouse} />
+              <NavLink to='/' className='me-3 ms-1 text-decoration-none text-danger active'>Home</NavLink>
+            </div>
+            <div className="side p-2 w-100 rounded my-2">
+              <FontAwesomeIcon className="text-danger" icon={faCar} />
+              <NavLink to='/cars' className='me-3 ms-1 text-decoration-none text-danger'>Carros</NavLink>
+            </div>
+            <div className="side p-2 w-100 rounded my-2">
+              <FontAwesomeIcon className="text-danger" icon={faStar} />
+              <NavLink to='/dashboard' className='me-3 ms-1 text-decoration-none text-danger'>Dashboard</NavLink>
+            </div>
           </div>
-          <div className="side p-2 w-100 rounded my-2">
-            <FontAwesomeIcon className="text-danger" icon={faCar} />
-            <NavLink to='/cars' className='me-3 ms-1 text-decoration-none text-danger'>Carros</NavLink>
+          <div>
+            {
+              user ? <Button Type="button" Text="Sair" onClick={() => [signout(), navigate('/login')]} /> : (
+                <>
+                  <div className="side p-2 w-100 rounded my-2">
+                    <FontAwesomeIcon className="text-danger" icon={faAddressCard} />
+                    <NavLink to='/register' className='me-3 ms-1 text-decoration-none text-danger'>Cadastrar-se</NavLink>
+                  </div>
+                  <div className="side p-2 w-100 rounded my-2">
+                    <FontAwesomeIcon className="text-danger" icon={faArrowRightToBracket} />
+                    <NavLink to='/login' className='me-3 ms-1 text-decoration-none text-danger'>Login</NavLink>
+                  </div>
+                </>
+              )
+            }
           </div>
-          <div className="side p-2 w-100 rounded my-2">
-            <FontAwesomeIcon className="text-danger" icon={faStar} />
-            <NavLink to='/dashboard' className='me-3 ms-1 text-decoration-none text-danger'>Dashboard</NavLink>
-          </div>
-          {
-            user ? <Button Type="button" Text="Sair" onClick={() => [signout(), navigate('/login')]} /> : (
-              <>
-                <div className="side p-2 w-100 rounded my-2">
-                  <FontAwesomeIcon className="text-danger" icon={faAddressCard} />
-                  <NavLink to='/register' className='me-3 ms-1 text-decoration-none text-danger'>Cadastrar-se</NavLink>
-                </div>
-                <div className="side p-2 w-100 rounded my-2">
-                  <FontAwesomeIcon className="text-danger" icon={faArrowRightToBracket} />
-                  <NavLink to='/login' className='me-3 ms-1 text-decoration-none text-danger'>Login</NavLink>
-                </div>
-              </>
-            )
-          }
         </div>
       </div>
     </header >

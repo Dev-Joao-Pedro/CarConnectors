@@ -23,6 +23,7 @@
     align-items: start;
     border-radius: 15px;
     background-color: rgba(0, 0, 0, 0.9);
+    z-index: 9999;
 }
 
 .side {
