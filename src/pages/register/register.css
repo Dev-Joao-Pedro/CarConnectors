@@ -1,0 +1,11 @@
+.main-register {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.div-register {
+    border-radius: 10px;
+}

@@ -1,0 +1,25 @@
+.div-card {
+  background-color: #111; 
+  min-height: 400px;      
+  display: flex;
+  flex-direction: column;
+}
+
+.card-body {
+  flex-grow: 1; 
+}
+
+.card-img-top {
+  height: 200px;      
+  object-fit: cover;  
+  border-top-left-radius: 0.5rem;
+  border-top-right-radius: 0.5rem;
+}
+
+.input-cars {
+    border-radius: 10px;
+}
+
+.input-cars:hover {
+    box-shadow: 0 0 0 0 #ffffff, 0 0 0 2px #dc3545;
+}

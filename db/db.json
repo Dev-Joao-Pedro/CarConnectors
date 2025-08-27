@@ -1,0 +1,108 @@
+{
+  "cars": [
+    {
+      "id": "1",
+      "img": [
+        "https://img.freepik.com/fotos-gratis/um-jipe-offroader-branco-no-estacionamento_114579-4007.jpg?w=740&t=st=1711559242~exp=1711559842~hmac=6409b9f3e5497d3cacf1f0b4112462df74bbbc8b22d35c941c72864df9448d0a",
+        "https://img.freepik.com/fotos-gratis/carro-3d-em-uma-rua-da-cidade_23-2150796852.jpg?t=st=1711490956~exp=1711491556~hmac=1d17516d098e75d7ec5a0193056ddb668fdf7984489f458c9e9dd0ed5abc01f6",
+        "https://img.freepik.com/fotos-premium/rayong-tailandia-11-de-setembro-de-2018-luz-traseira-da-bmw-mostrou_34872-107.jpg?w=740"
+      ],
+      "descrition": "Lorem",
+      "brand": "chevrolet",
+      "model": "Impala",
+      "year": "1967",
+      "milaeage": "12.985",
+      "value": "200.500",
+      "location": "Amontada - CE",
+      "favorite": false
+    },
+    {
+      "id": "2",
+      "img": [
+        "https://img.freepik.com/fotos-gratis/um-jipe-offroader-branco-no-estacionamento_114579-4007.jpg?w=740&t=st=1711559242~exp=1711559842~hmac=6409b9f3e5497d3cacf1f0b4112462df74bbbc8b22d35c941c72864df9448d0a",
+        "https://img.freepik.com/fotos-gratis/carro-3d-em-uma-rua-da-cidade_23-2150796852.jpg?t=st=1711490956~exp=1711491556~hmac=1d17516d098e75d7ec5a0193056ddb668fdf7984489f458c9e9dd0ed5abc01f6",
+        "https://img.freepik.com/fotos-premium/rayong-tailandia-11-de-setembro-de-2018-luz-traseira-da-bmw-mostrou_34872-107.jpg?w=740"
+      ],
+      "descrition": "Lorem",
+      "brand": "chevrolet'2",
+      "model": "Equinox",
+      "year": "1967'2",
+      "milaeage": "12.985'2",
+      "value": "200.500'2",
+      "location": "Amontada - CE'2",
+      "favorite": false
+    },
+    {
+      "id": "3",
+      "img": [
+        "https://img.freepik.com/fotos-gratis/um-jipe-offroader-branco-no-estacionamento_114579-4007.jpg?w=740&t=st=1711559242~exp=1711559842~hmac=6409b9f3e5497d3cacf1f0b4112462df74bbbc8b22d35c941c72864df9448d0a"
+      ],
+      "descrition": "Lorem",
+      "brand": "chevrolet'3",
+      "model": "SUV",
+      "year": "1967'3",
+      "milaeage": "12.985'3",
+      "value": "200.500'3",
+      "location": "Amontada - CE'3",
+      "favorite": false
+    },
+    {
+      "id": "65b5",
+      "img": [
+        "https://img.freepik.com/free-photo/3d-car-with-simple-background_23-2150796882.jpg?t=st=1711904177~exp=1711907777~hmac=9e2c40522308c6b985f44129be19bb6932206c37ba086b9be0729fb9d1642d99&w=826"
+      ],
+      "descrition": "Lorem",
+      "whatsapp": "55123456789",
+      "brand": "Porsche",
+      "model": "Porsche 911",
+      "year": "2022",
+      "milaeage": "2000",
+      "value": "1.000.000",
+      "location": "Amontada - CE'4",
+      "favorite": false
+    },
+    {
+      "id": "e924",
+      "img": [
+        "https://th.bing.com/th/id/OIP.FmGZEnLwyvTD2cc0iB56TgHaE8?pid=ImgDet&w=474&h=316&rs=1",
+        "https://th.bing.com/th/id/OIP.3oLGKB2t6ZsjXsK5t9IVTQHaEK?w=1200&h=675&rs=1&pid=ImgDetMain"
+      ],
+      "brand": "BMW",
+      "model": "BMW Protection",
+      "year": "2024",
+      "milaeage": "0",
+      "value": "500.000",
+      "location": "Rio de Janeiro - RJ",
+      "favorite": false,
+      "descrition": "Padrão de Qualidade BMW. A BMW trouxe para o Brasil o mais alto padrão no processo de blindagem de veículos, que estão disponíveis nos BMW X3, BMW X5, BMW Série 3 e BMW M3, inclusive nas versões Plug-in Híbridas.",
+      "whatsapp": "5588981032775"
+    },
+    {
+      "id": "6597",
+      "img": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Ferrari_F8_Tributo_Genf_2019_1Y7A5665.jpg/960px-Ferrari_F8_Tributo_Genf_2019_1Y7A5665.jpg"
+      ],
+      "brand": "Ferrari",
+      "model": "F8",
+      "year": "2025",
+      "milaeage": "0",
+      "value": "1.500.000",
+      "location": "Fortaleza",
+      "favorite": false,
+      "descrition": "O Ferrari F8 (Tipo F142MFL) é um carro esportivo com motor central produzido pela fabricante italiana de automóveis Ferrari",
+      "whatsapp": "88996996996"
+    }
+  ],
+  "users": [
+    {
+      "id": "bf00",
+      "email": "asd@dev.com",
+      "password": "1234"
+    },
+    {
+      "id": "9603",
+      "email": "hteste@dev.com",
+      "password": "1234"
+    }
+  ]
+}

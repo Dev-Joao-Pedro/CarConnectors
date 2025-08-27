@@ -1,0 +1,8 @@
+.input-input {
+    width: 95%;
+    outline: none;
+}
+
+.input-input:hover {
+    box-shadow: 0 0 0 0 #ffffff, 0 0 0 2px #dc3545;
+}

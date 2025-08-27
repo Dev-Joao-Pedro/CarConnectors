@@ -1,0 +1,20 @@
+.footer { 
+    background-color: #0a0a0a;
+}
+
+.icons-border {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}
+
+.icons-footer {
+    font-size: 20px;
+}
+
+.logo-footer {
+    min-width: 220px;
+}
